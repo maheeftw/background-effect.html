@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Background Effect CSS</title>
+
+<style>
+
+body{
+
+background-image:url('https://c.ndtvimg.com/2025-10/pgtd5f14_trionda_625x300_03_October_25.jpg?im=FitAndFill,algorithm=dnn,width=1200,height=738');
+
+  background-repeat: no-repeat; /*repeat*/
+  background-attachment: fixed; /*scroll*/
+  background-position: right top;
+  background-size: 500px; /*cover,contain,auto*/
+}
+    
+#grad1{
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+    background-image: linear-gradient(blue,red,purple);
+}
+
+#grad2{
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+    background-image: linear-gradient(to bottom right,blue,white,red);
+}
+
+#grad3{
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+    background-image: radial-gradient(skyblue,purple,white,red);
+}
+
+@keyframes example {
+    0% {background-color: skyblue;}
+    25% {background-color: green;}
+    50% {background-color: pink;}
+    100% {background-color: ivory;}
+}
+
+#box{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+    background-color: lightblue;
+    animation-name: example;
+    animation-duration: 5s;
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <div id="grad1">
+
+    </div>
+
+    <div id="grad2">
+    
+    </div>
+
+    <div id="grad3">
+    
+    </div>
+
+    <div id="box">
+    
+    </div>
+
+
+</body>
+
+</html>
